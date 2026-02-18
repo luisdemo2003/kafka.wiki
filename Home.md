@@ -35,8 +35,17 @@ lambda consume cafka
 onprem
 oracle?????----(kafka-connect and kakfa jdbc) --->kafka----------lambdaprocude-----kinesis-----lambdaconsumer  -----auroradb
 
+https://www.google.com/search?q=difference+between+kafka+and+kinesis&rlz=1C1RXQR_enUS1185US1186&oq=difference+between+kafka+and+kines&gs_lcrp=EgZjaHJvbWUqBwgAEAAYgAQyBwgAEAAYgAQyBggBEEUYOTIICAIQABgWGB4yDQgDEAAYhgMYgAQYigUyBwgEEAAY7wUyBwgFEAAY7wUyCggGEAAYogQYiQXSAQg3MDcxajBqN6gCCLACAfEFuay30yVkZtQ&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:0623d081,vid:_I43ivfQzVw,st:68
 
-aurora:
+
+
+kafka    ----kinesis ------ spark
+streaming     streamin     analyzing data
+better
+stronger
+nor managed     managed
+
+oracle---spring-boot---kafka----lambda-----kinesis---lamda -- aws oracle aurora
 
 
 
