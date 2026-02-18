@@ -6,7 +6,7 @@ sqs Simple Queue Service
  
 kafka: high throughput(big data time processing),  real time data streaming ,re-processinm,persistent, durable, 
 kafka: durable, needs management, better for replay
-sns/sqs   self managed, fully managed, not durable, 
+sns/sqs   self managed, **fully managed**, not durable, 
 sqs. message deleted once consunmed
 
 when: **kafka  **iot streaming, real time processing , activity tracking , event sourcing(state change stored as an event)
