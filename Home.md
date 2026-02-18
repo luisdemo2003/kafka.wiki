@@ -24,7 +24,7 @@ finally: use kafka for retry, reprocess,high data fast,  and sns/sqs for async d
 **kinesis **is like kafka on aws but it is serveless fully managed, kafka is better performance.
 
 kafka serverless?
-**confluent cloud** or amazon** msk** serverless
+**confluent cloud** or amazon **msk** serverless
 
 
 
