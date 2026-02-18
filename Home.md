@@ -27,6 +27,18 @@ kafka serverless?
 **confluent cloud** or amazon **msk** serverless
 
 
+java-produce kafka
+java-consume kakfa
+lambda produce kafka
+lambda consume cafka
+
+onprem
+oracle?????----(kafka-connect and kakfa jdbc) --->kafka----------lambdaprocude-----kinesis-----lambdaconsumer  -----auroradb
+
+
+aurora:
+
+
 
 
 
