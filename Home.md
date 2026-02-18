@@ -21,5 +21,13 @@ queue
 finally: use kafka for retry, reprocess,high data fast,  and sns/sqs for async decoupling of microservices
 
 
+kinesis is like kafka on aws but it is serveless fully managed, kafka is better performance.
+
+kafka serverless?
+confluent cloud or amazon msk serverless
+
+
+
+
 
 
